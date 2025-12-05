@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Asset</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-center text-primary">Add New patient</h2>
+        <form action="AddAssetServlet" method="post" class="mt-4">
+            <div class="mb-3">
+                <label for="name" class="form-label">Asset Name:</label>
+                <input type="text" class="form-control" name="name" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="description" class="form-label">Description:</label>
+                <textarea class="form-control" name="description" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label for="value" class="form-label">Value:</label>
+                <input type="number" step="0.01" class="form-control" name="value" required>
+            </div>
+
+            <button type="submit" class="btn btn-success">Add Asset</button>
+        </form>
+    </div>
+</body>
+</html>
